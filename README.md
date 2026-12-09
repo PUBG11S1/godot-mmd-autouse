@@ -6,9 +6,9 @@ Godot 4.7.1 .NET / Windows x64 的 MMD 插件源码：PMX 导入、VMD 模型与
 
 [B站主页](https://space.bilibili.com/475323100) · [GitHub 源码](https://github.com/PUBG11S1/godot-mmd-autouse) · [插件随包说明](addons/godot_mmd/README.md)
 
-自主代码采用 [MIT License](LICENSE)，版权署名为 `Copyright (c) 2026 paper朱`，允许商用及闭源集成，须保留版权与许可声明。第三方依赖和素材遵守各自许可。
+允许商用及闭源集成，须保留版权与许可声明。第三方依赖和素材遵守各自许可。
 
-如果这个项目帮到了你，欢迎 Star、关注作者，或在作品介绍中自愿注明项目来源；这些都不是使用条件。插件启用后，也可通过 Godot 的「项目 → 工具 → Godot MMD — paper朱的B站主页」主动访问，不会自动弹出网页。
+如果这个项目帮到了你，欢迎 Star、关注作者
 
 > **当前仓库仅公开源码，不是完整的一键安装发行包。** Windows 原生物理库 `libbulletc.dll` 的具体二进制构建来源和再分发依据尚在核查，因此本仓库不包含该 DLL，也不附带角色模型、动作、音乐或截图。源码可以编译；运行 Bullet 物理、执行完整物理验收和制作安装包前，必须先自行准备授权明确、ABI 兼容的原生库。
 
@@ -77,17 +77,3 @@ addons/godot_mmd/native/win-x64/libbulletc.dll
 
 安装器行为和回滚边界见 [Windows 安装器说明](docs/windows-installer.md)。该说明中的完整安装包流程以原生依赖已经准备齐全为前提。
 
-## 测试与贡献
-
-核心解析/动画/时钟/物理策略测试使用自制合成数据，不依赖私有模型或原生 DLL。反馈问题时请提供 Godot/.NET 版本、复现步骤和已脱敏日志；请勿在 Issue 或 PR 上传未经允许再分发的模型、动作、音乐、账号令牌或私人文件。
-
-作者入口的启用、禁用与重新启用回归测试不需要物理 DLL：
-
-```powershell
-# 先完成上面的 C# 编译，再替换为本机 Godot .NET 控制台程序路径。
-& "C:\path\to\Godot_v4.7.1-stable_mono_win64_console.exe" --headless --editor --path . --script res://tests/smoke/editor_branding.gd
-```
-
-该测试只检查主页菜单的注册和清理，不会打开浏览器，也不能替代原生物理或完整安装验收。
-
-本项目仅为独立插件，不代表或获得 Godot、MMD 或相关游戏权利人的官方背书。
