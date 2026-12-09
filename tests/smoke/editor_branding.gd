@@ -1,7 +1,7 @@
 @tool
 extends SceneTree
 
-const HOME_MENU := "Godot MMD — paper朱的B站主页"
+const HOME_MENU := "godot-mmd-autouse — paper朱的B站主页"
 
 func _initialize() -> void:
 	_run.call_deferred()

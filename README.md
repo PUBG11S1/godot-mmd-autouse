@@ -1,6 +1,6 @@
-# Godot MMD — source-only preview
+# godot-mmd-autouse
 
-Godot 4.7.1 .NET / Windows x64 的 MMD 插件源码：PMX 导入、VMD 模型与镜头动画、音频同步播放，以及 Bullet 刚体物理集成。
+适用于 Windows x64 / Godot 4.7.1 .NET 的 MMD 插件。支持 PMX 模型导入、VMD 动作与镜头播放及音频同步；Bullet 物理需要另行提供原生 DLL。
 
 由 B站 UP主 **paper朱** 发起并维护。欢迎到 [paper朱的B站主页](https://space.bilibili.com/475323100) 交流 Godot、MMD 和插件使用心得。
 
@@ -59,7 +59,7 @@ addons/godot_mmd/native/win-x64/libbulletc.dll
 
 以下流程须先准备好原生依赖：
 
-1. 用 .NET 版 Godot 打开根目录 `project.godot`，编译后确认 Godot MMD 插件启用。
+1. 用 .NET 版 Godot 打开根目录 `project.godot`，编译后确认 `godot-mmd-autouse` 插件已启用。
 2. 将你有权使用的 PMX 及完整贴图目录、模型 VMD 和音频文件放进工程。
 3. 打开 `demo/main.tscn`，把 PMX 场景实例放在 `ModelSlot` 下面，在模型根节点的 `Motion` 属性指定动作。
 4. 在 `Audio.Stream` 指定音频；有独立镜头 VMD 时，在 `MmdCamera.Motion` 指定镜头动作。纯镜头 VMD 会自动识别。

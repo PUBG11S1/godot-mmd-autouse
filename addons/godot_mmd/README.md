@@ -1,4 +1,4 @@
-# Godot MMD · paper朱
+# godot-mmd-autouse · paper朱
 
 作者与维护者：**paper朱** · [B站主页](https://space.bilibili.com/475323100)
 
@@ -8,7 +8,7 @@
 
 欢迎到 [paper朱的B站主页](https://space.bilibili.com/475323100) 交流 Godot、MMD 和插件使用心得。如果项目帮到了你，欢迎关注或在作品介绍中自愿注明项目来源；关注、Star 和宣传均不是使用条件。
 
-插件启用后，可在 Godot 的「项目 → 工具 → Godot MMD — paper朱的B站主页」打开主页。只有点击该菜单时才会调用浏览器，不会在启动或安装时自动打开网页，也不收集访问统计。
+插件启用后，可在 Godot 的「项目 → 工具 → godot-mmd-autouse — paper朱的B站主页」打开主页。只有点击该菜单时才会调用浏览器，不会在启动或安装时自动打开网页，也不收集访问统计。
 
 ## 文档与依赖
 

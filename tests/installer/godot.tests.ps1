@@ -16,7 +16,7 @@ if (-not $process.WaitForExit(60000)) { $process.Kill(); throw 'Godot installed-
 $output = $stdout.Result + $stderr.Result
 $code = $process.ExitCode
 $process.Dispose()
-if ($code -ne 0 -or $output -notmatch 'Godot MMD editor plugin enabled\.' -or $output -match 'Failed to load project assembly|SCRIPT ERROR:') {
+if ($code -ne 0 -or $output -notmatch 'godot-mmd-autouse editor plugin enabled\.' -or $output -match 'Failed to load project assembly|SCRIPT ERROR:') {
     $details = @($output -split "`n" | Where-Object { $_ -match 'assembly|Assembly|MMD|ERROR|Exception' }) -join "`n"
     throw "FAIL: installed C# plugin did not actually activate in Godot: $details"
 }
