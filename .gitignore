@@ -1,0 +1,27 @@
+.godot/
+.dotnet/
+.nuget/
+.appdata/
+.godot_user/
+**/bin/
+**/obj/
+dist/
+tools/
+demo/assets/
+demo/evidence/
+tests/fixtures/*.import
+*.user
+
+# Source-only publication: do not accidentally add native binaries, archives,
+# screenshots, installer backups, local publish staging or credentials.
+*.dll
+*.exe
+*.zip
+.godot_mmd_install/
+.publish/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+

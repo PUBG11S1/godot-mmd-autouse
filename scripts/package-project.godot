@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+config/name="Godot MMD Plugin Demo"
+run/main_scene="res://demo/main.tscn"
+
+[dotnet]
+project/assembly_name="GodotMmd"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/godot_mmd/plugin.cfg")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+
+[physics]
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=120
+jolt_physics_3d/simulation/velocity_steps=32
+jolt_physics_3d/simulation/position_steps=8

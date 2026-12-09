@@ -1,0 +1,17 @@
+<Project Sdk="Godot.NET.Sdk/4.7.1">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>GodotMmd</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="addons\godot_mmd\**\*.cs" />
+    <Compile Include="tests\RuntimeDiagnostics\**\*.cs" Condition="'$(MmdDiagnostics)' == 'true'" />
+    <ProjectReference Include="src\GodotMmd.Core\GodotMmd.Core.csproj" />
+    <PackageReference Include="RhuBulletSharp" Version="1.2.5" />
+    <None Include="addons\godot_mmd\native\win-x64\libbulletc.dll" Condition="Exists('addons\godot_mmd\native\win-x64\libbulletc.dll')" CopyToOutputDirectory="PreserveNewest" Link="libbulletc.dll" />
+  </ItemGroup>
+</Project>
