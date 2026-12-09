@@ -11,7 +11,7 @@ try {
         $reader = New-Object System.IO.StreamReader($entry[0].Open())
         try { $license = $reader.ReadToEnd().Replace("`r`n", "`n").Trim() } finally { $reader.Dispose() }
         $canonical = [System.IO.File]::ReadAllText((Join-Path $PSScriptRoot '..\..\LICENSE')).Replace("`r`n", "`n").Trim()
-        if ($license -ne $canonical -or -not $license.Contains('Copyright (c) 2026 PUBG11S1')) {
+        if ($license -ne $canonical -or -not $license.Contains(('Copyright (c) 2026 paper' + [char]0x6731))) {
             throw "FAIL: distributed license/attribution changed or truncated: $licensePath"
         }
     }

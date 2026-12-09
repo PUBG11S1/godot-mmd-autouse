@@ -1,5 +1,6 @@
 param([Parameter(Position=0, ValueFromRemainingArguments=$true)][string[]]$TargetPaths)
 $ErrorActionPreference = 'Stop'
+Write-Host ('Godot MMD | paper' + [char]0x6731 + ' | Bilibili: https://space.bilibili.com/475323100')
 try {
     if (@($TargetPaths).Count -ne 1 -or [string]::IsNullOrWhiteSpace($TargetPaths[0])) {
         throw 'Usage: drag ONE existing Godot .NET project folder or project.godot onto the CMD installer.'
